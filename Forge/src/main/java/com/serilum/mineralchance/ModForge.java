@@ -1,7 +1,7 @@
 package com.serilum.mineralchance;
 
-import com.natamus.collective.check.RegisterMod;
-import com.natamus.collective.check.ShouldLoadCheck;
+import com.serilum.collective.check.RegisterMod;
+import com.serilum.collective.check.ShouldLoadCheck;
 import com.serilum.mineralchance.forge.config.IntegrateForgeConfig;
 import com.serilum.mineralchance.forge.events.ForgeMiningEvent;
 import com.serilum.mineralchance.util.Reference;

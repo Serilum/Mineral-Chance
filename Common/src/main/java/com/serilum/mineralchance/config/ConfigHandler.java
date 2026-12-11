@@ -1,6 +1,6 @@
 package com.serilum.mineralchance.config;
 
-import com.natamus.collective.config.DuskConfig;
+import com.serilum.collective.config.DuskConfig;
 import com.serilum.mineralchance.util.Reference;
 
 import java.util.Arrays;

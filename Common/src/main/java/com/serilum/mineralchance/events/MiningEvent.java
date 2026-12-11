@@ -1,8 +1,8 @@
 package com.serilum.mineralchance.events;
 
-import com.natamus.collective.fakeplayer.FakePlayer;
-import com.natamus.collective.functions.MessageFunctions;
-import com.natamus.collective.functions.TaskFunctions;
+import com.serilum.collective.fakeplayer.FakePlayer;
+import com.serilum.collective.functions.MessageFunctions;
+import com.serilum.collective.functions.TaskFunctions;
 import com.serilum.mineralchance.config.ConfigHandler;
 import com.serilum.mineralchance.util.Util;
 import net.minecraft.ChatFormatting;

@@ -1,11 +1,11 @@
 package com.serilum.mineralchance.util;
 
-import com.natamus.collective.data.GlobalVariables;
-import com.natamus.collective.functions.CompareBlockFunctions;
-import com.natamus.collective.functions.ConfigFunctions;
-import com.natamus.collective.functions.WorldFunctions;
-import com.natamus.collective.objects.IdAmount;
-import com.natamus.collective.services.Services;
+import com.serilum.collective.data.GlobalVariables;
+import com.serilum.collective.functions.CompareBlockFunctions;
+import com.serilum.collective.functions.ConfigFunctions;
+import com.serilum.collective.functions.WorldFunctions;
+import com.serilum.collective.objects.IdAmount;
+import com.serilum.collective.services.Services;
 import com.serilum.mineralchance.config.ConfigHandler;
 import com.serilum.mineralchance.data.Variables;
 import net.minecraft.core.BlockPos;
